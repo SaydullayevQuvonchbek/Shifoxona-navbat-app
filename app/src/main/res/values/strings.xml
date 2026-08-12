@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">ClinicQueue</string>
+    <string name="status_waiting">Kutmoqda</string>
+    <string name="status_in_progress">Qabulda</string>
+    <string name="status_completed">Yakunlandi</string>
+    <string name="status_no_show">Kelmadi</string>
+    
+    <!-- Queue Fragment -->
+    <string name="queue_title">Navbatlar ro\'yxati</string>
+    <string name="queue_empty_title">Bugun navbat bo\'sh</string>
+    <string name="queue_empty_subtitle">Birinchi bemorni qo\'shish uchun \"+\" tugmasini bosing</string>
+    <string name="total_patients">Jami: %1$d</string>
+    
+    <!-- Add Patient -->
+    <string name="add_patient">Bemor qo\'shish</string>
+    <string name="edit_patient">Bemorni tahrirlash</string>
+    <string name="first_name">Ism</string>
+    <string name="last_name">Familiya</string>
+    <string name="doctor">Shifokor</string>
+    <string name="arrival_time">Kelgan vaqti</string>
+    <string name="note">Izoh (ixtiyoriy)</string>
+    <string name="save">Saqlash</string>
+    <string name="cancel">Bekor qilish</string>
+    <string name="error_required">Ushbu maydon to\'ldirilishi shart</string>
+    <string name="error_doctor_required">Shifokorni tanlang</string>
+    <string name="doctor_not_found">Avval shifokor qo\'shing</string>
+    
+    <!-- Sort Options -->
+    <string name="sort_title">Saralash</string>
+    <string name="sort_arrival_asc">Kelgan vaqti (eskidan yangiga)</string>
+    <string name="sort_arrival_desc">Kelgan vaqti (yangidan eskiga)</string>
+    <string name="sort_patient_asc">Bemor F.I.Sh. (A → Z)</string>
+    <string name="sort_patient_desc">Bemor F.I.Sh. (Z → A)</string>
+    <string name="sort_doctor_asc">Shifokor F.I.Sh. (A → Z)</string>
+    <string name="sort_doctor_desc">Shifokor F.I.Sh. (Z → A)</string>
+    
+    <!-- Bottom Nav -->
+    <string name="nav_queue">Navbat</string>
+    <string name="nav_doctors">Shifokorlar</string>
+    
+    <!-- Doctors -->
+    <string name="doctors_title">Shifokorlar</string>
+    <string name="add_doctor">Shifokor qo\'shish</string>
+    <string name="speciality">Mutaxassislik</string>
+    <string name="room_number">Xona raqami</string>
+</resources>

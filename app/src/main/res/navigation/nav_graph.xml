@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_queue">
+
+    <fragment
+        android:id="@+id/nav_queue"
+        android:name="com.example.clinicqueue.ui.queue.QueueFragment"
+        android:label="@string/queue_title"
+        tools:layout="@layout/fragment_queue">
+        
+        <action
+            android:id="@+id/action_queue_to_addEdit"
+            app:destination="@id/addEditPatientFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_doctors"
+        android:name="com.example.clinicqueue.ui.doctors.DoctorListFragment"
+        android:label="@string/doctors_title"
+        tools:layout="@layout/fragment_doctor_list" />
+
+    <fragment
+        android:id="@+id/addEditPatientFragment"
+        android:name="com.example.clinicqueue.ui.addedit.AddEditPatientFragment"
+        android:label="@string/add_patient"
+        tools:layout="@layout/fragment_add_edit_patient">
+        <argument
+            android:name="patientId"
+            app:argType="long"
+            android:defaultValue="-1L" />
+    </fragment>
+
+</navigation>
